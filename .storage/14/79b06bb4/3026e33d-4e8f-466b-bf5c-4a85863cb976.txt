@@ -1,0 +1,35 @@
+$ cd /workspace/shadcn-ui
+$ pnpm i && pnpm run lint && pnpm run build
+
+Lockfile is up to date, resolution step is skipped
+Packages: +427
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+.../node_modules/@swc/core postinstall$ node postinstall.js
+.../node_modules/@swc/core postinstall: Done
+.../esbuild@0.21.5/node_modules/esbuild postinstall$ node install.js
+.../esbuild@0.25.8/node_modules/esbuild postinstall$ node install.js
+.../esbuild@0.25.8/node_modules/esbuild postinstall: Done
+.../esbuild@0.21.5/node_modules/esbuild postinstall: Done
+
+Done in 3.5s
+
+> shadcnui@ lint /workspace/shadcn-ui
+> eslint --quiet ./src
+
+
+/workspace/shadcn-ui/src/pages/Orders.tsx
+  198:45  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  229:91  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  230:92  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  231:90  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  233:44  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  234:44  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  241:44  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  241:84  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  246:44  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  248:49  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  252:91  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+✖ 11 problems (11 errors, 0 warnings)
+
+ ELIFECYCLE  Command failed with exit code 1.
